@@ -36,6 +36,9 @@ AT+BLEINIT=2           // BLE server
 AT+BLEADVDATA="0201061aff4c000215fda50693a4e24fb1afcfc6eb0764782527b7f206c5"    //  iBeacon Advertisement Example
 AT+BLEADVSTART         // Start advertising
 AT+BLEADDR?            // Show BLE address
+
+AT+BLEADVSTOP          // Stop advertising
+AT+BLEINIT=0           // BLE off
 ```
 
 ![BLE_scanner](https://user-images.githubusercontent.com/26838069/70354070-060a5b80-186f-11ea-8085-2e2648d83795.png)
