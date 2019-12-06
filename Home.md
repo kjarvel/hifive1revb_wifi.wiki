@@ -1,8 +1,6 @@
-# Welcome to the hifive1revb_wifi wiki!
+## WiFi Transparent Transmission Example
 
-## WiFi Transparent Transmission example
-
-Start TCP server in Linux terminal:
+Start a TCP server in Linux terminal:
 ```
 nc -l 50904
 ```
@@ -27,3 +25,17 @@ AT+CIPCLOSE            // Close TCP connection
 AT+CWQAP               // Disconnect from AP
 AT+CWMODE=0            // Turn off Wi-Fi
 ```
+![Wifi_transparent_mode](https://user-images.githubusercontent.com/26838069/70353321-6c8e7a00-186d-11ea-8824-ab23bc14f306.png)
+
+
+## BLE iBeacon Example
+From [ESP32 AT Instruction Set and Examples](https://www.espressif.com/sites/default/files/documentation/esp32_at_instruction_set_and_examples_en.pdf), chapter 9.5. BLE AT Examples 
+
+```
+AT+BLEINIT=2           // BLE server
+AT+BLEADVDATA="0201061aff4c000215fda50693a4e24fb1afcfc6eb0764782527b7f206c5"    //  iBeacon Advertisement Example
+AT+BLEADVSTART         // Start advertising
+AT+BLEADDR?            // Show BLE address
+```
+
+![BLE_scanner](https://user-images.githubusercontent.com/26838069/70354070-060a5b80-186f-11ea-8085-2e2648d83795.png)
